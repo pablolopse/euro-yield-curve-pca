@@ -1,0 +1,8 @@
+ecbdata
+pandas
+numpy
+matplotlib
+scikit-learn
+plotly
+kaleido
+jupyter
